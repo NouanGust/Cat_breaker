@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://beitghsmv1lh6"]
+
+[ext_resource type="Texture2D" uid="uid://cggt2px31owe1" path="res://tijolo.png" id="1_1j4gj"]
+[ext_resource type="Script" uid="uid://c6ykl0oyktki3" path="res://tijolo.gd" id="1_7tpi2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7tpi2"]
+size = Vector2(30, 13)
+
+[node name="Tijolo" type="Area2D" unique_id=809464640]
+script = ExtResource("1_7tpi2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1355721897]
+texture_filter = 1
+texture = ExtResource("1_1j4gj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1415313906]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_7tpi2")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=419389037]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

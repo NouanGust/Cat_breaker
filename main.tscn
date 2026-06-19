@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dblq5jucrdhik"]
+
+[ext_resource type="Script" uid="uid://bbk3wax63uyll" path="res://brick_spawner.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://beitghsmv1lh6" path="res://tijolo.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://7s7ws61jn6x7" path="res://player.tscn" id="2_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=732026670]
+
+[node name="BrickSpawner" type="Node2D" parent="." unique_id=957261555]
+script = ExtResource("1_0xm2m")
+brick_scene = ExtResource("2_1bvp3")
+start_pos_y = 0.0
+spacing_x = 32.0
+spacing_y = 16.0
+
+[node name="Player" parent="." unique_id=1220319296 instance=ExtResource("2_h2yge")]
+position = Vector2(262, 736)
+scale = Vector2(0.3, 0.3)
